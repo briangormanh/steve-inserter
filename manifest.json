@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Steve Inserter",
+  "version": "1.0",
+  "description": "Replace any image on a web page with Steve",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["frustrated-4201046_1280.jpg"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
